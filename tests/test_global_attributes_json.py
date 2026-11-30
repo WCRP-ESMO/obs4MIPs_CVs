@@ -380,7 +380,7 @@ def test_attr_specs_cv_agrees_with_global_attributes(attrs, attr_specs):
         want = (
             (None, None)
             if cv is None
-            else (cv["table"], cv.get("key",None))
+            else (cv["table"], None if cv["key"] in (None, "drs_name") else cv["key"])
         )
         got = (e["source_collection"], e.get("source_collection_key"))
         if got != want:
