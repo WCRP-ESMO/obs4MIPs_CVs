@@ -13,7 +13,7 @@ catalog_properties:
 
 dataset_properties:
   - source_collection: aux_uncertainty_id
-    catalog_field_value_type: boolean
+    catalog_field_value_type: string_array
     is_required: false
 
   - source_collection: activity_id
