@@ -88,11 +88,12 @@
   value_type: string
   is_required: false
 - source_collection: source_id
+  source_collection_key: description
+  field_name: source
   value_type: string
   is_required: true
 - source_collection: source_id
-  field_name: source
-  source_collection_key: description
+  field_name: source_id
   value_type: string
   is_required: true
 - source_collection: null
