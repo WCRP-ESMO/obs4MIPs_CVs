@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "hussanom-mohc", "type": "variable", "drs_name": "hussanom-MOHC", "long_name": "Near-surface (~2m) Specific Humidity monthly mean anomalies from the 1991-2020 climatology period.", "standard_name": "specific_humidity_anomaly", "units": "1", "description": "Near-surface (usually, 2 meter) specific humidity anomaly."}

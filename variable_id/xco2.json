@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "xco2", "type": "variable", "drs_name": "xco2", "long_name": "column-average dry-air mole fraction of atmospheric carbon dioxide", "standard_name": "dry_atmosphere_mole_fraction_of_carbon_dioxide", "units": "1", "description": "Satellite retrieved column-average dry-air mole fraction of atmospheric carbon dioxide (XCO2)"}
