@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "ai-upscaling-0-100cm-csoil-1-0", "type": "source_id", "drs_name": "AI-upscaling-0-100cm-cSoil-1-0", "description": "Upscaled 0-100 cm soil organic carbon stock for the United States using multivariate geographic clustering and machine learning"}
