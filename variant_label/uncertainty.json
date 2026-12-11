@@ -1,0 +1,7 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "uncertainty",
+    "type": "variant_label",
+    "regex": "^[A-Za-z0-9]+-unc[A-Za-z0-9]+$",
+    "description": "obs4MIPs: the dataset preparer (institution_id or shorthand of the 3rd party preparer), followed by '-' and an uncertainty-based variant modifier (e.g. 'PCMDI', 'RSS-BE', 'RSS-r1'). Only letters, digits and '-', as required in file names and directories."
+}

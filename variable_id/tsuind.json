@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "tsuind", "type": "variable", "drs_name": "tsuind", "long_name": "Surface Temperature Uncertainty due to independent effects", "standard_name": "surface_temperature", "units": "K", "description": "Temperature of the lower boundary of the atmosphere, Uncertainty due to independent effects"}

@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "hurs-mohc", "type": "variable", "drs_name": "hurs-MOHC", "long_name": "Near-Surface Relative Humidity", "standard_name": "relative_humidity", "units": "%", "description": "The relative humidity with respect to liquid water for Tw > 0 C, and with respect to ice for Tw <= 0 C."}

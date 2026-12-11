@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "hussustd-mohc", "type": "variable", "drs_name": "hussustd-MOHC", "long_name": "Total (1 sigma) uncertainty in specific humidity including observation, sampling and coverage uncertainty.", "standard_name": "", "units": "1", "description": "1 sigma uncertainty in specific humidity including observation, sampling and coverage uncertainty."}

@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "xch4", "type": "variable", "drs_name": "xch4", "long_name": "column-average dry-air mole fraction of atmospheric methane", "standard_name": "dry_atmosphere_mole_fraction_of_methane", "units": "1", "description": "Satellite retrieved column-average dry-air mole fraction of atmospheric methane (XCH4)"}
