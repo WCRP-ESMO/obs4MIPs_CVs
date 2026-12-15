@@ -1,1 +1,10 @@
-{"@context": "000_context.jsonld", "id": "tropno2nobs", "type": "variable", "drs_name": "tropno2nobs", "long_name": "number of superobservations", "standard_name": "", "units": "1", "description": null}
+{
+    "@context": "000_context.jsonld",
+    "id": "tropno2nobs",
+    "type": "variable",
+    "drs_name": "tropno2nobs",
+    "long_name": "number of superobservations",
+    "standard_name": "",
+    "units": "1",
+    "description": "NO2 tropospheric number of superobservations"
+}

@@ -1,1 +1,10 @@
-{"@context": "000_context.jsonld", "id": "tropno2sd", "type": "variable", "drs_name": "tropno2sd", "long_name": "temporal standard deviation", "standard_name": "", "units": "molecules cm^-2", "description": null}
+{
+    "@context": "000_context.jsonld",
+    "id": "tropno2sd",
+    "type": "variable",
+    "drs_name": "tropno2sd",
+    "long_name": "temporal standard deviation",
+    "standard_name": "",
+    "units": "molecules cm^-2",
+    "description": "NO2 tropospheric temporal standard deviation"
+}
