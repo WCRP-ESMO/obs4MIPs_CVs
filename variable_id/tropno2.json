@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "tropno2", "type": "variable", "drs_name": "tropno2", "long_name": "NO2 tropospheric vertical column number density", "standard_name": "troposphere_mole_content_of_nitrogendioxide", "units": "molecules cm^-2", "description": null}
