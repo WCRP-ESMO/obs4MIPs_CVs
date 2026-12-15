@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "xch4sd", "type": "variable", "drs_name": "xch4sd", "long_name": "xch4sd", "standard_name": "xch4sd", "units": "1", "description": "Standard deviation of XCH4 L2 observations"}

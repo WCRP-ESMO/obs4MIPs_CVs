@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "xch4nobs", "type": "variable", "drs_name": "xch4nobs", "long_name": "xch4nobs", "standard_name": "xch4nobs", "units": "1", "description": "Number of individual satellite XCH4 L2 observations"}

@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "tsucom", "type": "variable", "drs_name": "tsucom", "long_name": "Surface Temperature Uncertainty due to common effects", "standard_name": "surface_temperature", "units": "K", "description": "Temperature of the lower boundary of the atmosphere, Uncertainty due to common effects"}

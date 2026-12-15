@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "xco2stderr", "type": "variable", "drs_name": "xco2stderr", "long_name": "xco2stderr", "standard_name": "xco2stderr", "units": "1", "description": "Standard error of the average including single sounding noise and potential seasonal and regional biases"}
