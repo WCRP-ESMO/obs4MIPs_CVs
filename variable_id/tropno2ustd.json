@@ -1,0 +1,10 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "tropno2ustd",
+    "type": "variable",
+    "drs_name": "tropno2ustd",
+    "long_name": "standard uncertainty of tropno2",
+    "standard_name": "",
+    "units": "molecules cm^-2",
+    "description": "NO2 tropospheric standard uncertainty"
+}
