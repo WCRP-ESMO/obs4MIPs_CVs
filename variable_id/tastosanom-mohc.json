@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "tastosanom-mohc", "type": "variable", "drs_name": "tastosanom-MOHC", "long_name": "Land and Ocean Temperature Anomaly", "standard_name": "surface_temperature_anomaly", "units": "1", "description": "SST (ocean) merged with land surface air temperature (2m) anomaly from 1961-1990 climatology"}

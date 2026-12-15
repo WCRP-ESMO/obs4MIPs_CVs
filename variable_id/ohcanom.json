@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "ohcanom", "type": "variable", "drs_name": "ohcanom", "long_name": "Basin scale ocean heat content", "standard_name": "northward_ocean_heat_transport", "units": "J", "description": ""}

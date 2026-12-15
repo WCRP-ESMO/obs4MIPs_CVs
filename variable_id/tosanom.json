@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "tosanom", "type": "variable", "drs_name": "tosanom", "long_name": "Sea Surface Temperature Anomaly", "standard_name": "sea_surface_temperature", "units": "degC", "description": "Temperature anomaly of upper boundary of the liquid ocean, including temperatures below sea-ice and floating ice shelves."}
