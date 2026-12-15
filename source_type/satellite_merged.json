@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "satellite_merged", "type": "obs_type", "drs_name": "satellite_merged", "description": "gridded product based on both in-situ instruments and satellite measurements"}

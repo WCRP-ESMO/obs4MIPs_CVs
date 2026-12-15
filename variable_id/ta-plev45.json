@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "ta-plev45", "type": "variable", "drs_name": "ta-plev45", "long_name": "Air Temperature", "standard_name": "air_temperature", "units": "K", "description": "Air Temperature"}

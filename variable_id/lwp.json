@@ -1,0 +1,10 @@
+{
+    "@context": "000_context.jsonld",
+    "id": "lwp",
+    "type": "variable",
+    "drs_name": "lwp",
+    "long_name": "Liquid Water Path",
+    "standard_name": "atmosphere_mass_content_of_cloud_liquid_water",
+    "units": "kg m-2",
+    "description": "The total mass of liquid water in cloud per unit area."
+}

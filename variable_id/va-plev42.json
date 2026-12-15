@@ -1,0 +1,1 @@
+{"@context": "000_context.jsonld", "id": "va-plev42", "type": "variable", "drs_name": "va-plev42", "long_name": "Northward Wind", "standard_name": "northward_wind", "units": "m s-1", "description": "Meridional wind (positive in a northward direction)."}
